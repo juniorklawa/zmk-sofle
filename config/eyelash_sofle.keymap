@@ -92,11 +92,11 @@
 
         layer_1 {
             bindings = <
-&kp F1      &kp F2  &kp F3  &kp F4     &kp F5     &kp F6    &mmv MOVE_UP     &kp F7     &kp F8    &kp F9      &kp F10          &kp F11           &kp F12
-&kp GRAVE   &trans  &trans  &mkp MCLK  &mkp RCLK  &mkp MB4  &mmv MOVE_DOWN   &kp PG_UP  &kp HOME  &kp UP      &kp END          &kp MINUS         &kp EQUAL
-&trans      &trans  &trans  &trans     &trans     &mkp MB5  &mmv MOVE_LEFT   &kp PG_DN  &kp LEFT  &kp DOWN    &kp RIGHT        &kp LEFT_BRACKET  &kp RIGHT_BRACKET
-&trans      &trans  &trans  &trans     &trans     &trans    &mmv MOVE_RIGHT  &trans     &trans    &kp INSERT  &kp PRINTSCREEN  &trans            &trans
-&kp C_MUTE  &trans  &trans  &trans     &trans     &trans    &mkp LCLK        &trans     &trans    &trans      &trans           &trans
+&kp F1      &kp F2             &kp F3        &kp F4      &kp F5         &kp F6    &mmv MOVE_UP     &kp F7     &kp F8    &kp F9      &kp F10          &kp F11           &kp F12
+&kp GRAVE   &trans             &trans        &mkp MCLK   &mkp RCLK      &mkp MB4  &mmv MOVE_DOWN   &kp PG_UP  &kp HOME  &kp UP      &kp END          &kp MINUS         &kp EQUAL
+&trans      &kp RA(LS(GRAVE))  &kp RA(APOS)  &kp RA(N6)  &kp RA(GRAVE)  &mkp MB5  &mmv MOVE_LEFT   &kp PG_DN  &kp LEFT  &kp DOWN    &kp RIGHT        &kp LEFT_BRACKET  &kp RIGHT_BRACKET
+&trans      &trans             &trans        &trans      &trans         &trans    &mmv MOVE_RIGHT  &trans     &trans    &kp INSERT  &kp PRINTSCREEN  &trans            &trans
+&kp C_MUTE  &trans             &trans        &trans      &trans         &trans    &mkp LCLK        &trans     &trans    &trans      &trans           &trans
             >;
 
             display-name = "lower";
